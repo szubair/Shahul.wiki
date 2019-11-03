@@ -1,4 +1,4 @@
-**Things to be taken care**
+**Bathroom Details**
 
 - Bathroom fittings, please use items which are durable, simple and long lasting (no show-off)
 - Bathroom closet flush tanks - It should NOT be concealed into the wall.
