@@ -7,7 +7,7 @@
 -
  
 **Electrical Details**
-- What's the plan to manager power cut. Inverter or Generator?
+- What's the plan to manage power cut - Inverter or Generator?
 - 
 
 **Aluminum Windows**
