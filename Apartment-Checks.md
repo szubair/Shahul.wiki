@@ -4,6 +4,7 @@
 
 **Common Floor**
 - The Septic tank; there is an issue of water getting filled easily from the soil, so preventable measures had to be applied to avoid such situations.
+-
  
 **Electrical Details**
 - What's the plan to manager power cut. Inverter or Generator?
