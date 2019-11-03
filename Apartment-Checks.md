@@ -9,3 +9,6 @@
 **Electrical Details**
 - What's the plan to manager power cut. Inverter or Generator?
 - 
+
+**Aluminum Windows**
+- Mosquito nets should be included in the Windows.
