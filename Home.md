@@ -1,1 +1,4 @@
-Welcome to the Shahul wiki!
+Welcome to the Apartment Design wiki!
+
+Images:
+![KF](https://github.com/szubair/Shahul/blob/master/IMG-kitchenFloor.jpg)
