@@ -15,6 +15,7 @@ Images:
 |py depp|0.2|0.2|0.1|
 
 JSON Format:
+
 {
 "AppName01": "[dev: 0.10, qa: 0.05, prod: 0.2]",
 "AppName02": "[dev: 0.10, qa: 0.05, prod: 0.2]"
