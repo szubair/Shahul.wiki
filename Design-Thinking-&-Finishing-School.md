@@ -8,3 +8,7 @@ _Dated: 20/10/2025_
 * I will add intersted people into the program group in our LMS tool
 * We need to understand our LMS tool 
 * We need to add contents
+
+Links:
+---
+1. List https://docs.google.com/spreadsheets/d/1ekgLEvY8joqj2t0Z52_toYi-oHLJwHiNFTZY06Gqrzo/edit?usp=sharing 
