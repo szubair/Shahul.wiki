@@ -1,6 +1,6 @@
 _Dated: 10/5/2025_
 * Selling gemklip products in riyadh
-* Have a meeting with our boys on 19th OCT(tentative date).
+* Next meeting with more details on 19th OCT(tentative date).
 
 _Dated: 20/10/2025_
 * Decided to include more people in the course.
