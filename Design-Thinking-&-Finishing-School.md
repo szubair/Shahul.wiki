@@ -2,3 +2,9 @@ _Dated: 10/5/2025_
 * Selling gemklip products in riyadh
 * Have a meeting with our boys on 19th OCT(tentative date).
 
+_Dated: 20/10/2025_
+* Decided to include more people in the course.
+* Shanavaska will add topics/points related to attributes/skills that we discuss on this program
+* I will add intersted people into the program group in our LMS tool
+* We need to understand our LMS tool 
+* We need to add contents
