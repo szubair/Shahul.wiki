@@ -9,6 +9,16 @@ _Dated: 20/10/2025_
 * We need to understand our LMS tool 
 * We need to add contents and participants in the LMS tool
 
+Draft:
+Adding categories: (Topics)
+- Suggestions
+- Posts
+- Feedback
+-
+Question & Answers
+Gamification - Levels & LeaderBoard 
+Adding students using email addr
+
 _Web Links:_
 1. [List of Students](https://docs.google.com/spreadsheets/d/1ekgLEvY8joqj2t0Z52_toYi-oHLJwHiNFTZY06Gqrzo/edit?usp=sharing)
 2. [LMS Tool](https://communi.com/design-thinking)
