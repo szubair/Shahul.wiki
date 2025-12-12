@@ -16,7 +16,7 @@ Adding categories: (Topics)
 - Feedback
 -
 Question & Answers
-Gamification - Levels & LeaderBoard 
+Gamification - Levels & LeaderBoard
 Adding students using email addr
 
 _Web Links:_
