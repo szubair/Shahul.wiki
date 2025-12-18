@@ -15,9 +15,13 @@ Adding categories: (Topics)
 - Posts
 - Feedback
 -
-Question & Answers
+Question & Answers:
 Gamification - Levels & LeaderBoard
 Adding students using email addr
+Thingstodo:
+- Rescue Team
+- Performer / High contributer
+
 
 _Web Links:_
 1. [List of Students](https://docs.google.com/spreadsheets/d/1ekgLEvY8joqj2t0Z52_toYi-oHLJwHiNFTZY06Gqrzo/edit?usp=sharing)
