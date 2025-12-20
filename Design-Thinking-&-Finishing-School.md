@@ -1,7 +1,7 @@
 
 _Dated: 10/12/2025_
 - share the course link (hellogive.co) 
-- All Sundays - 8AM to 10AM - IST (21st to 18th Jan)
+- All Sundays - 8AM to 10AM - IST (21st Dec to 18th Jan)
 - Vedio recording -> shananaska
 - Take notes of the classes and share with your team members
 - How we are providing the ismail al-jazari's book (let them search in the internet)
