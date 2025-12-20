@@ -9,6 +9,7 @@ _Dated: 20/10/2025_
 * We need to understand our LMS tool 
 * We need to add contents and participants in the LMS tool
 
+_Dated: 10/12/2025_
 Draft:
 Adding categories: (Topics)
 - Suggestions
