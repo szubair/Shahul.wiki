@@ -1,5 +1,4 @@
 _Dated: 10/5/2025_
-* Selling gemklip products in riyadh
 * Next meeting with more details on 19th OCT(tentative date).
 
 _Dated: 20/10/2025_
